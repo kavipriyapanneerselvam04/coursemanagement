@@ -1,0 +1,125 @@
+/* .x {
+    align-items: center;
+    background-color:#04f7ff74;
+    width: 500px;
+    margin: 0 auto;
+    height: 250px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #3ae8ee;
+}
+ */
+ /* .x {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(4, 247, 255, 0.46);
+    width: 500px;
+    margin: 20px auto;
+    height: 250px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(58, 232, 238, 0.6);
+    text-align: center;
+}
+
+.x input[type='text'] {
+    padding: 8px;
+    margin: 10px 0;
+    width: 80%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.x button {
+    padding: 8px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #04f7ff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.x button:hover {
+    background-color: #03cfd0;
+}
+
+.x ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+} */
+.x {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(4, 247, 255, 0.2);
+    width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(58, 232, 238, 0.4);
+    transition: box-shadow 0.3s ease;
+}
+
+.x:hover {
+    box-shadow: 0 8px 20px rgba(58, 232, 238, 0.6);
+}
+
+.x input[type='text'] {
+    padding: 10px;
+    margin: 15px 0;
+    width: 85%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.x input[type='text']:focus {
+    border-color: #04f7ff;
+    box-shadow: 0 0 5px rgba(4, 247, 255, 0.5);
+}
+
+.x button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #04f7ff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.x button:hover {
+    background-color: #03cfd0;
+    transform: scale(1.05);
+}
+
+.x ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    text-align: left;
+}
+
+.x li {
+    background: rgba(4, 247, 255, 0.1);
+    padding: 8px 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.x li:hover {
+    background-color: rgba(4, 247, 255, 0.2);
+}
